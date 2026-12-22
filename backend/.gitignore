@@ -1,0 +1,66 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Python ###
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+### React / Node ###
+node_modules/
+dist/
+
+### CodeShield uploads ###
+backend/uploads/
+
+### Datasets and generated ML files ###
+ai-service/datasets/
+
+### Environment secrets ###
+.env
+.env.*
+!.env.example
+
+### Temporary files ###
+*.log
+.DS_Store
+# CodeShield Python environment
+/ai-service/venv/
+
+# CodeShield datasets and generated ML files
+/ai-service/datasets/
+
+# Python cache
+/ai-service/**/__pycache__/

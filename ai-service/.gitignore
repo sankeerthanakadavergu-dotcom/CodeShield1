@@ -1,0 +1,27 @@
+# Python
+ai-service/venv/
+ai-service/**/__pycache__/
+*.pyc
+
+# React
+node_modules/
+dist/
+
+# Java
+backend/target/
+
+# Uploaded projects
+backend/uploads/
+
+# Datasets and generated ML files
+ai-service/datasets/
+
+# Environment secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Logs
+*.log
