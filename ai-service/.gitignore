@@ -24,4 +24,4 @@ ai-service/datasets/
 .vscode/
 
 # Logs
-*.log
+*.log.venv/
