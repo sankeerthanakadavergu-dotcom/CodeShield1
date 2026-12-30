@@ -25,3 +25,5 @@ ai-service/datasets/
 
 # Logs
 *.log
+
+ai-service/.venv/
